@@ -1,0 +1,1 @@
+Here is where we will compile a glossary of terms used within the SSMSE package.
