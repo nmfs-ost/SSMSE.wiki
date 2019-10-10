@@ -6,8 +6,8 @@ In general, please follow the [Tidyverse style guide](https://style.tidyverse.or
 
 # Use of branches
 
-While `SSMSE` is a in progress, we will be using the development branch to build out the first version. We plan to then push the first release version to master. Afterwards, the master will always represent the working release version. The development should also be working also, but will be less reliable than master. Improvements and new development should be pushed to the development branch.
+While `SSMSE` is in progress, we will be using the development branch to build out the first version. We plan to then push the first release version to master. Afterwards, the master will always represent the latest release version. We will strive to keep the development branch to also be working, but it may be less reliable than the master branch.
 
 # Submitting work
 
-If possible, submitting a pull request would be the easiest way to incorporate your work into the existing code base. However, we are open to other ways of incorporating work into the code for those not comfortable submitting pull requests.
+If possible, submitting a pull request would be the easiest way to incorporate your work into the existing code base. However, we are open to other ways of incorporating work into the code for those who are not comfortable submitting pull requests.
