@@ -4,9 +4,13 @@ For those who wish to contribute to SSMSE, please be aware that we try to follow
 
 In general, please follow the [Tidyverse style guide](https://style.tidyverse.org/) when developing new code. We strive to follow this guide, although you may find slip-ups within the code. Please feel free to submit pull requests to fix style.
 
-# Use of branches
+# Use of development and master branches
 
 While `SSMSE` is in progress, we will be using the development branch to build out the first version. We plan to then push the first release version to master. Afterwards, the master will always represent the latest release version. We will strive to keep the development branch to also be working, but it may be less reliable than the master branch.
+
+# Workflows for contributing
+
+See this [nmfs-fish-tools resource](https://github.com/nmfs-fish-tools/Resources/blob/master/Git_resources/BestWorkflows.md) for general workflow advice on github. Specific workflow guidance for SSMSE is outlined below.
 
 ## Workflow for developers with direct push access
 Developers with push access to the SSMSE repository will use a [feature branch workflow with pull requests](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow). Note that the "master" in the linked resource would be how the "development" branch is treated in SSMSE. If the developer wants work to be reviewed before being merged into development, they will follow this workflow. Otherwise, for work that they do not want reviewed, they can push directly to the development branch.
