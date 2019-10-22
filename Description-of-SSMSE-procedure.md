@@ -1,3 +1,7 @@
-This is a technical description of the MSE procedure used in SSMSE. This is intended for those who would like more insight into how SSMSE works, but do not wish to read the source code.
+This is a technical description of the MSE procedure used in SSMSE. This is intended for those who would like more insight into how SSMSE works, but do not wish to read the source code. *Please note that this page, like SSMSE is still in active development*
 
-*Please note that this page, like SSMSE is still in active development*
+### Implemented
+For each scenario, SSMSE starts with the user providing a fitted Stock Synthesis model (or selecting an model from the SSMSE package) to use as an OM. For each iteration of the scenario, SSMSE turns the SS fitted model into an OM and runs it once with no estimation with Stock Synthesis in order to get the "true" values. If desired, the model can also produce a bootstrapped data set from SS. Otherwise, the expected values in SS and some sampling functions implemented in the R package can be used to get a dataset (not yet implemented). The dataset is then used to run an estimation model (not yet implemented) or used in a proxy for the estimation model to determine reference points and managment quantities.
+
+### Future steps: feedback from the first iteration of EM into OM (and for each iteration thereafter)
+The catch for the next n years before the next assessment is then added (possibly with implemenation error) back into the SS operating model, where it can be used to produce true values and (if desired) sampled data for the next n years. These new data values can be appended to the original dataset and then used to get the next round of reference points and management quantities. 
