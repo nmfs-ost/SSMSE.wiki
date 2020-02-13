@@ -6,6 +6,8 @@ For those who wish to contribute to SSMSE, please be aware that we try to follow
 
 In general, please follow the [Tidyverse style guide](https://style.tidyverse.org/) when developing new code. We strive to follow this guide, although you may find slip-ups within the code. Please feel free to submit pull requests to fix style.
 
+Making descriptive commit messages can be helpful; we recommend following [these guidelines](https://github.com/nwfsc-assess/PacFIN.Utilities/wiki/Convention-for-commit-messages) to improve formatting of commit messages. If a commit is associated with an issue, it is also helpful to include the issue number in the commit (e.g., including `#123` in the commit message will add a note to issue 123 that the commit referenced the issue).
+ 
 ## Use of development and master branches
 
 While `SSMSE` is in progress, we will be using the development branch to build out the first version. We plan to then push the first release version to master. Afterwards, the master will always represent the latest release version. We will strive to keep the development branch to also be working, but it may be less reliable than the master branch.
