@@ -26,3 +26,8 @@ Developers without direct push access can [fork the repository](https://happygit
 # Want to contribute, but need help understanding SSMSE?
 
 Maybe [this wiki page on organization](https://github.com/nmfs-fish-tools/SSMSE/wiki/SSMSE-package-organization) or [this page on description of the procedure](https://github.com/nmfs-fish-tools/SSMSE/wiki/Description-of-SSMSE-procedure) can help.
+
+## Notes
+
+### Travis CI
+Travis errors if tests take longer than 10 min to run. Possible solutions to allow tests to run longer: https://github.com/travis-ci/travis-ci/issues/3849#issuecomment-255096774 or https://github.com/travis-ci/travis-ci/issues/3849#issuecomment-345686242
