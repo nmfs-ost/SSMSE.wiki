@@ -11,6 +11,7 @@ SSMSE attempts to balance having too many R scripts (e.g., one per function) wit
 | parse_MS.R       | Get new catch from EM or proxy based on the management strategy. |
 | runSS.R          | Run stock synthesis models. |
 | runSSMSE.R       | Run the high-level wrapper functions. |
+| utils.R          | Utility functions (e.g., move files, get generic values) |
 
 
 
