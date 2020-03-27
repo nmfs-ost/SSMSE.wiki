@@ -1,6 +1,6 @@
 SSMSE attempts to use functions that are as independent as possible (so that it is possible to write unit tests for any function), but are called within the wrapper functions in script runSSMSE.R (including run_SSMSE, run_SSMSE_scen, and run_SSMSE_iter).
 
-SSMSE attempts to balance having too many R scripts (e.g., one per function) with in the R subdirectory with having so few that the scripts are long and functions are impossible to find. Refactoring which scripts functions are found in may need to be reevaluated as the package grows.  Here are descriptions of each of the scripts (as of 11/29/19).
+SSMSE attempts to balance having too many R scripts (e.g., one per function) with in the R subdirectory with having so few that the scripts are long and functions are impossible to find. Refactoring which scripts functions are found in may need to be reevaluated as the package grows.  Here are descriptions of each of the scripts (as of 3/27/2020).
 
 | R script name  | Description   |
 | -------------  | ------------- |
