@@ -1,6 +1,9 @@
+# How can I contribute?
 
-# Conventions
-For those who wish to contribute to SSMSE, please be aware that we try to follow these conventions.
+While the most obvious ways to contribute are to report bugs, suggest features, and add code, we want to make it clear that [you don't have to contribute code](https://opensource.guide/how-to-contribute/#you-dont-have-to-contribute-code) to make SSMSE better. In particular, we would love help with documentation, creating examples, and designing graphics (e.g., a [hex sticker](http://hexb.in/)). However, we would love to hear other ways you would like to contribute, too, so please don't hesitate to reach out.
+
+# Conventions for contributing code
+For those who wish to contribute code to SSMSE, please be aware that we try to follow these conventions.
 
 ## Style
 
