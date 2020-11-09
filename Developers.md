@@ -34,3 +34,13 @@ Maybe [this wiki page on organization](https://github.com/nmfs-fish-tools/SSMSE/
 
 ### Travis CI
 Travis errors if tests take longer than 10 min to run. Possible solutions to allow tests to run longer: https://github.com/travis-ci/travis-ci/issues/3849#issuecomment-255096774 or https://github.com/travis-ci/travis-ci/issues/3849#issuecomment-345686242
+
+# Notes on how to edit and update the bookdown user manual
+
+The [SSMSE user manual](https://nmfs-fish-tools.github.io/SSMSE/manual/) is written using [bookdown](https://github.com/rstudio/bookdown). The source code for the manual is in .Rmd files in the [inst/bookdown subfolder of SSMSE](https://github.com/nmfs-fish-tools/SSMSE/tree/master/inst/bookdown). Each chapter is in a separate .Rmd file.
+
+To update the user manual:
+
+1) Edit .Rmd locally on your computer and commit changes.
+2) use `bookdown::serve_book(dir = "inst/SSMSE")` to update the .html output files. This will also show a preview of the output. Note that if more changes are made and save to the .Rmd files, the `serve_book` command will automatically recompile the output on saving. To stop recompiling, restart the R session.
+3) Output is saved in the [docs/manual subfolder of SSMSE](https://github.com/nmfs-fish-tools/SSMSE/tree/master/docs/manual). Commit the changes made to this folder and push them to remote to update the documentation online. Note that these changes need to be in the master branch to show up online.
