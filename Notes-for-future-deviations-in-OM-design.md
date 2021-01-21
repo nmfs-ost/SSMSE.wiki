@@ -12,8 +12,9 @@ I think the user could structure a dataframe that contained the parameter change
 | "M_1"  | "fixed"          | 2021          | 0.3 | NA | NA | "scen_1" | NA |
 | "M_1"  | "fixed"          | 2025          | 0.1 | NA | NA |  "scen_2" | NA |
 | "sel_p_2" | "random" | 2021          |  0.4   | 0.1  | 1 (or name)?| "scen_2" | NA |
+| "sel_p_1  | "manual"  | 2021          | NA      | NA  | NA | "scen_2| list(list(0.1:0.3), list(0.3:0.1)) | 
 
-I'm not sure if this df should also have inputs for rec devs and implementation error? Probably yes?
+I'm not sure if this df should also have inputs for rec devs and implementation error? Probably yes? Note the "manual" one just shows vals for 2 iterations.
 
 Need the scenario names for each line? Or is it better to have 1 data frame per scenario as a list? Probably a broader question to think about for the other user inputs?
 
@@ -27,18 +28,21 @@ For each iteration of the MSE loop:
 
 # Time varying parameters: which approach?
 
-There are blocks, env linages, and devs in SS. Probably just need to use 1 of these in the context of an OM. I am not sure which would be the easiest way to do this.
+There are blocks, env linages, and devs in SS. NV thinks that **deviations** may be the way to go, as in all cases we will need to modify the par file. This is probably the most direct way to do it (no neeed to add new blocks, add data to the data file; just modify the ctl file line and the par file at the appropriate location)
 
 # Use cases
 1. User wants random value for each year into the future
 2. User wants a new selectivity pattern each year in the future
 3. User wants to add a new fleet to sample length comps from
 4. User wants to add in a red tide year
+5. User wants to use a t distribution to sample randome values for a catchability parameter for each year into the future (use a custom or manual input option)
 
 # to do next
+- [ ] Brainstorm this collaboratively to come up with the design
 - [ ] Implement this just to change M (start with pseudocode if seems necessary)
 - [ ] Investigate diff tv approaches and which one should be used. How will the .par file come into play here?
 - [ ] Figure out scenarios for adding or removing pieces of the model, such as entire fleets. Can this be incorporated into the approach described here?
 
-- [ ] Do we need to consider allowing structural changes for the EM? or leave to the user?
+- [x] Do we need to consider allowing structural changes for the EM? or leave to the user? Leave to user!
 - [ ] Think about what helper functions could be included to help users set this up?  Maybe 1 to create column names, maybe 1 to get the col names, maybe to create the df for something simple?
+- [ ] What documentation needs to be written to help the user?
