@@ -1,16 +1,21 @@
+# important design questions to figure out:
+
+1. How should users refer to which parameters they want to modify? The names in the control.ss_new file? The par file names? The names in SS_read_par_3.30? Something else?
+
+2. How to input custom values for a parameter? A list of lists (by iteration) for a column (does the "custom vals" like the one below work)?
+
+# Example data frame
 I think the user could structure a dataframe that contained the parameter changes they wanted. This data frame could look something like:
 
-| param | type_change | year_start | val_or_mean | SD |
-| ------- | -------------- | ----------- | ------------- | --- |
-| "M_1"  | "fixed"          | 2021          | 0.3               | NA |
-| "M_1"  | "fixed"          | 2025          | 0.1               | NA |
-| "sel_p_2" | "random" | 2021          |  0.4              | 0.1  |
+| param | type_change | year_start | val_or_mean | SD |        scope | scenario | custom_vals |
+| ------- | -------------- | ----------- | ------------- | --- | --- | ---------| ------|
+| "M_1"  | "fixed"          | 2021          | 0.3 | NA | NA | "scen_1" | NA |
+| "M_1"  | "fixed"          | 2025          | 0.1 | NA | NA |  "scen_2" | NA |
+| "sel_p_2" | "random" | 2021          |  0.4   | 0.1  | 1 (or name)?| "scen_2" | NA |
 
+I'm not sure if this df should also have inputs for rec devs and implementation error? Probably yes?
 
-Maybe need an additional "scope" col for "random"?
-
-I'm not sure if this df should also have inputs for rec devs and implementation error?
-
+Need the scenario names for each line? Or is it better to have 1 data frame per scenario as a list? Probably a broader question to think about for the other user inputs?
 
 # Pseudocode
 For each iteration of the MSE loop:
