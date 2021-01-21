@@ -1,9 +1,10 @@
 # important design questions to figure out:
 
 1. How should users refer to which parameters they want to modify? The names in the control.ss_new file? The par file names? The names in SS_read_par_3.30? Something else?
+  - r4ss::SS_read_par_3.30 uses the names from the control file list, which makes the par file easier to read. These may be the names to use, as users could also read in their model using the r4ss functions to see the names that they should use in their data frame. 
 
 2. How to input custom values for a parameter? A list of lists (by iteration) for a column (does the "custom vals" like the one below work)?
-
+  
 # Example data frame
 I think the user could structure a dataframe that contained the parameter changes they wanted. This data frame could look something like:
 
