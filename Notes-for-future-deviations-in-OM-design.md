@@ -31,6 +31,8 @@ For each iteration of the MSE loop:
 
 There are blocks, env linages, and devs in SS. NV thinks that **deviations** may be the way to go, as in all cases we will need to modify the par file. This is probably the most direct way to do it (no neeed to add new blocks, add data to the data file; just modify the ctl file line and the par file at the appropriate location)
 
+We will have to consider what to do if there are already time varying parameters in the original OM. Maybe stop them at the original model end year, then add then add on deviations as needed?
+
 # Use cases
 1. User wants random value for each year into the future
 2. User wants a new selectivity pattern each year in the future
