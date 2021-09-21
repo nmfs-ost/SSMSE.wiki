@@ -1,4 +1,0 @@
-## This is a place to add helpful notes on topics relevant to SSMSE development or tips on developing R packages in general
-
-### How to make Linux/mac versions of Stock synthesis (and other programs) executable
-Linux and Mac versions of SS need to have executable permissions to run, which is not always the case. It is not obvious how to know when this is the case if developing on a Windows Machine. However, [this article](https://medium.com/@akash1233/change-file-permissions-when-working-with-git-repos-on-windows-ea22e34d5cee) explains how to easily see the permissions and change the permissions using git on a Windows machine.
