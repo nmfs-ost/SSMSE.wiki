@@ -35,3 +35,7 @@ To update the user manual:
 1) Edit .Rmd locally on your computer and commit changes.
 2) use `bookdown::serve_book(dir = "inst/bookdown", output_dir = "../../docs/manual)` to update the .html output files in docs/manual. This will also show a preview of the output. Note that if more changes are made and save to the .Rmd files, the `serve_book` command will automatically recompile the output on saving. To stop recompiling, restart the R session.
 3) Output is saved in the [docs/manual subfolder of SSMSE](https://github.com/nmfs-fish-tools/SSMSE/tree/master/docs/manual). Commit the changes made to this folder and push them to remote to update the documentation online. Note that these changes need to be in the main branch to show up online.
+
+# How to make Linux/mac versions of Stock synthesis (and other programs) executable
+
+Linux and Mac versions of SS need to have executable permissions to run, which is not always the case. It is not obvious how to know when this is the case if developing on a Windows Machine. However, [this article](https://medium.com/@akash1233/change-file-permissions-when-working-with-git-repos-on-windows-ea22e34d5cee) explains how to easily see the permissions and change the permissions using git on a Windows machine.
